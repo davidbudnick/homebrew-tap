@@ -3,7 +3,7 @@ cask "redis-tui" do
   name "redis-tui"
   desc "A powerful TUI for managing Redis databases"
   homepage "https://github.com/davidbudnick/redis-tui"
-  version "1.0.58"
+  version "1.0.59"
 
   livecheck do
     skip "Auto-generated on release."
@@ -14,22 +14,22 @@ cask "redis-tui" do
   on_macos do
     on_intel do
       url "https://github.com/davidbudnick/redis-tui/releases/download/v#{version}/redis-tui_#{version}_Darwin_x86_64.tar.gz"
-      sha256 "0197ea362167bde1e5ba4cb0006dc695850723f321276d98916a9bd38d9c08b4"
+      sha256 "4d84fd493fbc2ce22d2faeaf5f8b56d67d8cf7ded27c94fdc7074174ddd18fdf"
     end
     on_arm do
       url "https://github.com/davidbudnick/redis-tui/releases/download/v#{version}/redis-tui_#{version}_Darwin_arm64.tar.gz"
-      sha256 "a981059702acad3c188e909d38ebb3cbc4d6967699e65dc7beb149e009c911af"
+      sha256 "3aa90cdf036ddcb27a3d7ee9defcb7098bcd2d0f821a3d942126b5be2d6ad049"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/davidbudnick/redis-tui/releases/download/v#{version}/redis-tui_#{version}_Linux_x86_64.tar.gz"
-      sha256 "dab138aabb9e4e122e975f29712066a52eb3173a8cceec471074e420c1823151"
+      sha256 "83e82a231481c94f8b3e0948453d97d5815de41e2665f1a69472759aaf6c79d1"
     end
     on_arm do
       url "https://github.com/davidbudnick/redis-tui/releases/download/v#{version}/redis-tui_#{version}_Linux_arm64.tar.gz"
-      sha256 "933ee2e0fc178e49e0aba55a6b8ade162c2d5621bb92330b88695abeb651504a"
+      sha256 "0ccd688f1bdd714a81cdb1f1bb7eb9cba9cef923afa0e51e115508a2cc90a4a1"
     end
   end
 
